@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background-color: rgb(3, 55, 3);
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 70px;
+  color: yellow;
+}
+
+.message {
+  font-size: 25px;
+  font-style: italic;
+}
+
+p {
+  font-size: 25px;
+}
+
+.start {
+}
